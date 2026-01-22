@@ -1,1 +1,3 @@
-:wq
+vim: :wq
+nano: ^X
+
