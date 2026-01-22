@@ -2,4 +2,4 @@ Hello, Git!
 
 Let's add more to the file.
 
-And a lot more. Paid by the word like Dumas.
+And a lot more. Paid by the word like Hugo.
